@@ -1,0 +1,15 @@
+DATA LOG
+******************************
+Customer Name: Joe Bloggs
+Garden Service: Hedge Cutting
+VAT: R150.0
+Discount: R50.0
+Total: R1100.0
+******************************DATA LOG
+******************************
+Customer Name: John Doe
+Garden Service: Hedge Cutting
+VAT: R150.0
+Discount: R50.0
+Total: R1100.0
+******************************
